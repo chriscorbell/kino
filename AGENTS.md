@@ -69,10 +69,6 @@ Editing a document includes removing what it no longer needs: a limitation now f
 - Comments explain why the code is shaped the way it is: the constraint, the upstream quirk, or the failure that produced it. Match the density and register of the file you are in.
 - Prose in documents, comments, and pull requests is plain and specific, with sentence case headings and straight quotes. Use periods and commas where an em dash would go. Skip emoji.
 
-## Work tracking
-
-Work on this project is tracked on the kardboard board [`kino`](https://kardboard.cc/b/kino), through the `kardboard` MCP server. Keep the board true to the work: find or create a task's card before starting it, and move the card as the work moves. The server's instructions say what each column is for.
-
 ## Shipping
 
 Work on a branch inside this checkout, never in a separate worktree, so `main` here stays what `main` is. If the tree holds unrelated uncommitted work, stash it or ask; branching around it hides it. Ship each validated chunk as its own pull request rather than accumulating several. After it merges, delete the branch and fast-forward `main` to `origin/main` before starting the next.

@@ -4,7 +4,6 @@ Read when: you need to know what the agent-friendly program changed in Kino, or 
 
 Status: complete; every unit has merged.
 Source: the plan Chris approved on 2026-10-18 and his decisions of the same day. The plan and its evidence (mining tables, prototype reports, the replay of the historical mistakes, and the decision trail) live on `mbp`, under `~/.claude/projects/-Users-chris-Code-kino/agent-friendly/`, moved there from `agent-pc` on 2026-10-19; this note carries what another machine needs.
-Card: "Rearchitect the repo so agents stop repeating the same mistakes" on the [kino board](https://kardboard.cc/b/kino). Each unit below has its own card.
 
 ## Objective
 
@@ -25,7 +24,7 @@ A review of every commit, pull request and issue found 126 commits that fixed an
 - Full autopilot: each pull request has one owner who builds it and merges it, but only after CI is green and an independent verification of its head passes.
 - Separate git worktrees are allowed for this program, an exception to the `AGENTS.md` rule.
 - The Shield's release build may be replaced to run the TV suite, with a release build reinstalled at the end. On 2026-10-21 Chris allowed any Shield work without asking, and the published 0.1.0-rc.6 went back on the Shield that day after #322's device run.
-- Product calls took the plan's defaults. ADR 0033 lists the client differences kept on purpose and those still being aligned, each with its card. ADR 0034 records leaving without saving once Stremio Core has stopped.
+- Product calls took the plan's defaults. ADR 0033 lists the client differences kept on purpose and those still being aligned. ADR 0034 records leaving without saving once Stremio Core has stopped.
 
 ## Operating rules on mbp while it ran
 
@@ -40,4 +39,4 @@ F1 judged each of the 152 mistakes against `main` at 88220ea. When they happened
 
 ## Left for later
 
-Card rv9zhqnc76cuy7 holds two follow-ups from #328. The exit gate's case list is written four times, and a failure during a successful save is reported as Back.
+Two follow-ups from #328 remain. The exit gate's case list is written four times, and a failure during a successful save is reported as Back.
